@@ -1,0 +1,30 @@
+{
+  "name": "practicaapi",
+  "version": "1.0.0",
+  "description": "1. CLONAR EL REPOSITORIO .....\r 2. INSTALAR DEPENDENCIAS\r     ``` bash\r     npm i\r     ```\r - Express\r - Algo mas",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Auriban/practicaApi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Auriban/practicaApi/issues"
+  },
+  "homepage": "https://github.com/Auriban/practicaApi#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0"
+  }
+}
